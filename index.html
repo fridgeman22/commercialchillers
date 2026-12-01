@@ -2311,6 +2311,18 @@ function declineCookies() {
   }
 })();
 
+// Auto-open product modal from URL param (?modal=productId)
+(function() {
+  const p = new URLSearchParams(window.location.search).get('modal');
+  if (p) {
+    window.addEventListener('load', function() {
+      const shop = document.getElementById('shop');
+      if (shop) shop.scrollIntoView({ behavior: 'instant' });
+      setTimeout(() => { if (typeof openModal === 'function') openModal(p); }, 200);
+    });
+  }
+})();
+
 // Smooth scroll
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {

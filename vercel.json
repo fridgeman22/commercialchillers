@@ -3,7 +3,12 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "commercialchillers.co.uk" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "commercialchillers.co.uk"
+        }
+      ],
       "destination": "https://www.commercialchillers.co.uk/:path*",
       "permanent": true
     }
@@ -12,6 +17,30 @@
     {
       "source": "/admin",
       "destination": "/admin-orders.html"
+    },
+    {
+      "source": "/chillers/upright-cabinets",
+      "destination": "/chillers/upright-cabinets.html"
+    },
+    {
+      "source": "/chillers/prep-counters",
+      "destination": "/chillers/prep-counters.html"
+    },
+    {
+      "source": "/chillers/blast-chillers",
+      "destination": "/chillers/blast-chillers.html"
+    },
+    {
+      "source": "/chillers/undercounter-fridges",
+      "destination": "/chillers/undercounter-fridges.html"
+    },
+    {
+      "source": "/chillers/ice-machines",
+      "destination": "/chillers/ice-machines.html"
+    },
+    {
+      "source": "/chillers/bottle-coolers",
+      "destination": "/chillers/bottle-coolers.html"
     }
   ]
 }
